@@ -5,6 +5,7 @@
    1.1 下载java安装包 jdk-7u80-linux-x64.tar.gz
 
     wget http://download.oracle.com/otn-pub/java/jdk/7/jdk-7-linux-x64.tar.gz
+    tar -zxf jdk-7-linux-x64.tar.gz /opt/jdk7
    1.2 配置java环境
         
     vi /etc/profile # 加入下面环境
@@ -57,7 +58,8 @@
 	driver=oracle.jdbc.driver.OracleDriver  
 	conn=jdbc:oracle:thin:@{oralce_host_ip}:1521:orcl  
 	user=benchmarksql  
-	password=benchmarksql  
+	password=benchmarksql
+        schema=benchmarksql.  
 	
 	
  2.4 创建数据库用户
